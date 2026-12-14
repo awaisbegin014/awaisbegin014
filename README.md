@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Muhammad%20Awais&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer&descSize=20&descAlignY=58" alt="Muhammad Awais — Full-Stack Developer" />
 
-<a href="https://muhammad-awais-portfolio-jade.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=I+build+full-stack+web+apps+end+to+end;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+Django+%C2%B7+PostgreSQL;10+client+projects+shipped+in+2026;Open+to+full-stack+roles+%F0%9F%9A%80" alt="Typing intro" /></a>
+<a href="https://www.awaisshaikh.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=I+build+full-stack+web+apps+end+to+end;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+Django+%C2%B7+PostgreSQL;10+client+projects+shipped+in+2026;Open+to+full-stack+roles+%F0%9F%9A%80" alt="Typing intro" /></a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://muhammad-awais-portfolio-jade.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://www.awaisshaikh.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-awais14/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:awaisshaikhcs786@gmail.com)
 ![Open to work](https://img.shields.io/badge/%E2%9C%85_Open_to_work-22C55E?style=for-the-badge)
